@@ -1,0 +1,53 @@
+# Design system tokens: define color palette (primary, secondary, accent, grayscale) and typography scale
+
+**Task ID:** T-001
+**Status:** BACKLOG
+**Importance:** MUST
+**Complexity:** 8/10
+**Urgency:** 10/10
+**Dependencies:** None
+
+## Description
+
+```markdown
+## Task: Design System - Color Palette & Typography
+
+You are a design engineer. Define a comprehensive design system for the [가칭] 보안 강화 당근마켓 클론 앱, including:
+
+### 1. Color Palette
+- Primary: brand key color
+- Secondary: complementary support color
+- Accent: highlight/color for CTAs and notifications
+- Grayscale: range from white to black (at least 5 stops)
+
+### 2. Typography & Font
+- Font families: headings, body text, code (Korean + Latin)
+- Font weight scale: regular, medium, semibold, bold
+- Font size scale: h1, h2, h3, body-large, body-regular, caption
+
+---
+
+### Deliverables
+1. JSON design tokens:
+   ```json
+   {
+     "color": { ... },
+     "font": { ... }
+   }
+   ```
+2. Tailwind CSS `theme.extend` snippet showing how to integrate these tokens.
+
+Ensure the output is ready for direct integration into a Next.js + Tailwind CSS project.
+
+MUST Guidelines:
+- only implement what is written in prompt.
+- tidy first.
+
+
+
+  
+
+---
+
+**Created:** 2025-12-03T01:04:38.949Z
+**Updated:** 2025-12-03T01:04:38.949Z

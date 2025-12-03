@@ -1,0 +1,51 @@
+# Implement 상품 검색 UI with 필터 및 결과 리스트 using mock data
+
+**Task ID:** T-003
+**Status:** BACKLOG
+**Importance:** MUST
+**Complexity:** 8/10
+**Urgency:** 8/10
+**Dependencies:** None
+
+## Description
+
+```markdown
+## Task: Feature Implementation - 상품 검색 UI
+
+Implement the item search interface for the [가칭] 보안 강화 당근마켓 클론 앱. Focus on front-end only, using mock JSON data.
+
+### User Journey
+1. 앱 실행 → 2. 검색창에 키워드 입력 → 3. 필터 옵션 선택 → 4. 결과 리스트 확인
+
+### Functional Requirements
+- SearchBar component: 입력값 변경 시 결과를 실시간 필터링
+- FilterPanel component: 가격 오름차순/내림차순, 카테고리, 거리 필터
+- ResultList component: 아이템 카드 그리드(이미지, 제목, 가격)
+- NoResults 화면 처리
+
+### Data Flow
+1. `SearchPage` loads `items.json` mock data
+2. 사용자가 키워드/필터 조합 변경 → 로컬 상태로 필터링
+3. 필터된 배열을 `ResultList`에 props 전달
+
+### Deliverables
+- Next.js 페이지 파일: `src/app/search/page.tsx`
+- React 컴포넌트: `SearchBar.tsx`, `FilterPanel.tsx`, `ResultList.tsx`, `ItemCard.tsx`
+- TypeScript 타입 정의 파일: `types.ts`
+- Tailwind CSS로 스타일링
+- Mock data: `public/mock/items.json` (최소 10개 아이템)
+
+Ensure components are responsive and accessible. Provide code snippets and folder structure overview.
+
+MUST Guidelines:
+- only implement what is written in prompt.
+- tidy first.
+
+
+
+  
+
+---
+
+**Created:** 2025-12-03T01:04:38.949Z
+**Updated:** 2025-12-03T01:04:38.949Z

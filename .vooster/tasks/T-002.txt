@@ -1,0 +1,78 @@
+# Create a UI-only mockup spec covering all pages, flows, components, and layout
+
+**Task ID:** T-002
+**Status:** BACKLOG
+**Importance:** MUST
+**Complexity:** 8/10
+**Urgency:** 9/10
+**Dependencies:** None
+
+## Description
+
+```markdown
+## Task: UI-Only Mockup Specification
+
+Produce a detailed UI-only mockup specification for the [가칭] 보안 강화 당근마켓 클론 앱. Include the following sections:
+
+### Product Summary
+- 짧은 한두 줄로 앱의 핵심 가치와 보안 차별화 포인트 설명
+
+### Target Users
+- 20–30대 직장인, 자취생 등 주 이용자 페르소나
+
+### Design Mood
+- 키워드 예: Clean, Trustworthy, Friendly, Modern
+
+### Color Palette
+- 재사용될 주요 색상 요약 (Primary, Secondary, Accent, Grayscale)
+
+### UI Guidelines
+- 버튼, 입력창, 카드, 네비게이션 스타일 가이드
+- 라운드, 그림자, 마진/패딩 기준
+
+### User Journey
+- 앱 실행 → 검색 → 상품 상세 → 채팅 → 안전 결제 → 후기
+- 각 단계는 화살표(→)로 연결
+
+### Common Components
+- Navbar, TabBar, Button, Input, Card, Modal, Badge, Avatar
+
+### Sitemap (페이지 경로 & 접근 권한)
+- / (guest)
+- /login (guest)
+- /signup (guest)
+- /search (user)
+- /item/[id] (user)
+- /sell (user)
+- /chat (user)
+- /profile (user)
+
+### Page Implementations
+For each key page, specify:
+- Core Purpose: 페이지의 주요 기능
+- Key Components: 사용될 컴포넌트 목록
+- Layout Structure: 헤더, 본문, 푸터 등 레이아웃 계층
+
+### Layout Components
+- Applicable Routes: 해당 레이아웃이 적용될 경로
+- Core Components: 네비게이션, 사이드바 등
+- Responsive Behavior: 모바일/태블릿/데스크탑 레이아웃 변경 요약
+
+---
+
+Deliver a Figma-ready document: artboard 이름, 프레임 크기, 레이어 구조, 컴포넌트 명세 포함.
+
+MUST Guidelines:
+- only implement what is written in prompt.
+- tidy first.
+- Implement UI-only mockup only. Use **dummy data** for now.
+- Be sure every routing works.
+-Be sure root route works.
+
+
+  
+
+---
+
+**Created:** 2025-12-03T01:04:38.949Z
+**Updated:** 2025-12-03T01:04:38.949Z

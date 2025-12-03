@@ -1,0 +1,36 @@
+{
+  "totalCount": 3,
+  "downloadedAt": "2025-12-03T04:15:47.331Z",
+  "tasks": [
+    {
+      "taskId": "T-001",
+      "summary": "Design system tokens: define color palette (primary, secondary, accent, grayscale) and typography scale",
+      "status": "BACKLOG",
+      "importance": "MUST",
+      "complexity": 8,
+      "urgency": 10,
+      "createdAt": "2025-12-03T01:04:38.949Z",
+      "updatedAt": "2025-12-03T01:04:38.949Z"
+    },
+    {
+      "taskId": "T-002",
+      "summary": "Create a UI-only mockup spec covering all pages, flows, components, and layout",
+      "status": "BACKLOG",
+      "importance": "MUST",
+      "complexity": 8,
+      "urgency": 9,
+      "createdAt": "2025-12-03T01:04:38.949Z",
+      "updatedAt": "2025-12-03T01:04:38.949Z"
+    },
+    {
+      "taskId": "T-003",
+      "summary": "Implement 상품 검색 UI with 필터 및 결과 리스트 using mock data",
+      "status": "BACKLOG",
+      "importance": "MUST",
+      "complexity": 8,
+      "urgency": 8,
+      "createdAt": "2025-12-03T01:04:38.949Z",
+      "updatedAt": "2025-12-03T01:04:38.949Z"
+    }
+  ]
+}
